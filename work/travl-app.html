@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Travl.app — Case study — Anton Shmatko</title>
+<meta name="description" content="An iOS travel app that brings a whole trip into one place: plan it, save for it together with friends, and book flights, hotels and tours, from the first idea to the boarding pass.">
+<script>var d=document.documentElement;try{localStorage.removeItem('theme');if(sessionStorage.getItem('theme')!=='dark')d.setAttribute('data-theme','light')}catch(e){d.setAttribute('data-theme','light')}</script>
+<script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('enter');setTimeout(function(){document.documentElement.classList.remove('enter')},5000)}</script>
+<link rel="canonical" href="https://www.antonshmatko.com/work/travl-app">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Anton Shmatko">
+<meta property="og:url" content="https://www.antonshmatko.com/work/travl-app">
+<meta property="og:title" content="Travl.app — Case study — Anton Shmatko">
+<meta property="og:description" content="An iOS travel app that brings a whole trip into one place: plan it, save for it together with friends, and book flights, hotels and tours, from the first idea to the boarding pass.">
+<meta property="og:image" content="https://www.antonshmatko.com/assets/og.png?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/case.css">
+<script src="../assets/media.js"></script>
+</head>
+<body>
+<canvas id="stars" aria-hidden="true"></canvas>
+
+<!--
+  CASE PAGE: Travl.app
+  Media:  media/travl-app/01 … 13 (01 is the cover; all 4:3); card.jpg is the 4:3 card image.
+-->
+<div class="page">
+  <header class="top">
+    <div class="wrap">
+      <a class="id" href="../index.html" aria-label="Anton Shmatko — home"><span class="logo" aria-hidden="true"></span></a>
+      <nav class="main" aria-label="Main">
+        <a class="link" href="index.html">Work</a>
+        <a class="link" href="../about.html">About</a>
+        <a class="pill" href="#contact">Say hello</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap case-hero" data-enter>
+      <a class="label back" href="index.html"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true" width="14" height="14"><path d="M13 8H3M7 4L3 8l4 4" stroke="currentColor" stroke-width="1.5"/></svg>All work</a>
+      <span class="label eyebrow">Case study · Product design · iOS</span>
+      <h1>Travl.app</h1>
+      <p class="lede">An iOS travel app that brings a whole trip into one place: plan it, save for it together with friends, and book flights, hotels and tours, from the first idea to the boarding pass.</p>
+
+      <dl class="case-meta">
+        <div><dt class="label">My role</dt><dd>Product Designer (UI/UX)</dd></div>
+        <div><dt class="label">Scope</dt><dd>UI/UX · Prototype · Visual Identity</dd></div>
+        <div><dt class="label">Platform</dt><dd>iOS</dd></div>
+      </dl>
+
+      <figure class="case-cover">
+        <div class="frame" style="--ratio: 4 / 3">
+          <img src="../media/travl-app/01.jpg" alt="Travl.app logo above a Rome trip goal card with flights, hotel, tours and friends planning together">
+        </div>
+      </figure>
+    </div>
+
+    <div class="wrap case-body">
+      <div class="case-text reveal">
+        <h2>Overview</h2>
+        <div class="body">
+          <p>Travl.app is a mobile app for planning trips with the people you travel with. You set a trip as a goal, see what it will cost, save for it week by week in a shared wallet with friends and family, build an itinerary around your interests, and book flights, hotels and tours, all in one streamlined app.</p>
+        </div>
+      </div>
+
+      <div class="gallery">
+        <figure class="full">
+          <div class="frame" style="--ratio: 4 / 3">
+            <img src="../media/travl-app/02.jpg" alt="Travl.app icon on its grid next to the line: “Your entire trip, from booking to planning, in one streamlined app.”" loading="lazy">
+          </div>
+        </figure>
+      </div>
+
+      <div class="case-text reveal">
+        <h2>My role</h2>
+        <div class="body">
+          <p>I designed the product end to end: the user flows, the interface for iOS, an interactive prototype, and a small visual system with the logo, palette, type and icons.</p>
+        </div>
+      </div>
+
+      <div class="gallery">
+        <figure class="full">
+          <div class="frame" style="--ratio: 4 / 3">
+            <img src="../media/travl-app/03.jpg" alt="Travl.app style guide: SF Pro Display, blue, pink, yellow, green and purple, the logo shapes and interest tags" loading="lazy">
+          </div>
+        </figure>
+      </div>
+
+      <div class="case-text reveal">
+        <h2>Challenge</h2>
+        <div class="body">
+          <p>Group trips fall apart between too many places: one app for flights, another for hotels, a chat for plans and a spreadsheet for who pays what. The app had to bring planning, saving and booking together and make a shared goal feel simple, motivating and fair for everyone in the group.</p>
+        </div>
+      </div>
+
+      <div class="case-text reveal">
+        <h2>Approach</h2>
+        <div class="body">
+          <ul>
+            <li><b>A trip as a goal.</b> A six-step flow, where, when, budget or luxury, company and comfort, turns an idea into a savings goal with a clear breakdown of transport, stay, dining and activities.</li>
+            <li><b>Saving together.</b> Each trip gets a wallet friends can contribute to, with a weekly amount, a countdown to departure and progress everyone can see, plus clear states when a wallet is pending or fails.</li>
+            <li><b>Plans around interests.</b> Pick what you love, from culture and nightlife to food and adventure, and get a day-by-day itinerary with places on a map.</li>
+            <li><b>Booking in the same place.</b> Flights, hotels and tours with transparent prices, a simple checkout, and tickets that go straight to Apple Wallet.</li>
+            <li><b>Friendly and clear.</b> Large numbers for what matters, soft colour cards for each trip, rounded shapes and a calm black-and-white base.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="gallery">
+        <figure class="full">
+          <div class="frame" style="--ratio: 4 / 3">
+            <img src="../media/travl-app/04.jpg" alt="Travl.app goal flow, step 2: choosing flexible or exact dates and the months to visit Rome" loading="lazy">
+          </div>
+        </figure>
+        <figure class="full">
+          <div class="frame" style="--ratio: 4 / 3">
+            <img src="../media/travl-app/05.jpg" alt="Travl.app goal flow, steps 4 to 6: savings goal of $3,500, company and comfort, and inviting contributors" loading="lazy">
+          </div>
+        </figure>
+        <figure class="full">
+          <div class="frame" style="--ratio: 4 / 3">
+            <img src="../media/travl-app/06.jpg" alt="Travl.app trip goals in colour cards: London, Berlin, Sydney and Rome, with wallet states and tickets" loading="lazy">
+          </div>
+        </figure>
+        <figure class="full">
+          <div class="frame" style="--ratio: 4 / 3">
+            <img src="../media/travl-app/07.webp" alt="Travl.app My Goals: Trip to Rome with family, days to go and savings progress, itineraries and contribution history" loading="lazy">
+          </div>
+        </figure>
+      </div>
+
+      <div class="case-text reveal">
+        <h2>Planning and booking</h2>
+        <div class="body">
+          <p>Friends join a trip with an invite link and see every contribution as it comes in. Notifications keep the group on track, and the itinerary, map, tours, flights and hotel details live next to the goal, so the trip goes from an idea to a booked plan without leaving the app.</p>
+        </div>
+      </div>
+
+      <div class="gallery">
+        <figure class="full">
+          <div class="frame" style="--ratio: 4 / 3">
+            <img src="../media/travl-app/08.jpg" alt="Travl.app Invite Contributor screen with contacts and contributions around it" loading="lazy">
+          </div>
+        </figure>
+        <figure class="full">
+          <div class="frame" style="--ratio: 4 / 3">
+            <img src="../media/travl-app/09.jpg" alt="Travl.app notifications: trip ideas, contributions, invites, payment reminders and purchased tickets" loading="lazy">
+          </div>
+        </figure>
+        <figure class="full">
+          <div class="frame" style="--ratio: 4 / 3">
+            <img src="../media/travl-app/10.jpg" alt="Travl.app itinerary interests and the line icon set" loading="lazy">
+          </div>
+        </figure>
+        <figure class="full">
+          <div class="frame" style="--ratio: 4 / 3">
+            <img src="../media/travl-app/11.jpg" alt="Travl.app Los Angeles itinerary with tours, place details and a map" loading="lazy">
+          </div>
+        </figure>
+        <figure class="full">
+          <div class="frame" style="--ratio: 4 / 3">
+            <img src="../media/travl-app/12.webp" alt="Travl.app tours, flight details, ticket with Add to Apple Wallet, contact details and hotels" loading="lazy">
+          </div>
+        </figure>
+        <figure class="full">
+          <div class="frame" style="--ratio: 4 / 3">
+            <img src="../media/travl-app/13.jpg" alt="Travl.app wallet creation, purchase summary, hotel info, top up and flight checkout" loading="lazy">
+          </div>
+        </figure>
+      </div>
+
+      <div class="case-text reveal">
+        <h2>Outcome</h2>
+        <div class="body">
+          <p>Travl.app came together as a complete, prototyped iOS experience that takes a trip from the first idea to a shared savings goal and a booked plan, with a friendly visual system ready to grow with the product.</p>
+        </div>
+      </div>
+    </div>
+
+    <section class="next-wrap" aria-label="Next project">
+      <div class="wrap">
+        <a class="next" href="lumi-ai.html">
+          <div>
+            <span class="label next-label">Next project</span>
+            <h2>Lumi AI</h2>
+            <p>An AI-powered analytics platform that turns complex business data into actionable insights through conversational AI, interactive dashboards, and connected knowledge sources.</p>
+            <span class="work-cta">View case study <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg></span>
+          </div>
+          <div class="frame" data-ph="off" style="--ratio: 16 / 9; --g: linear-gradient(135deg, #2347F5, #7F95FF)">
+            <img src="../media/lumi-ai/01.jpg" alt="" loading="lazy">
+          </div>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot" id="contact">
+    <div class="wrap">
+      <span class="label">Let’s work together</span>
+      <a class="foot-cta" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=antonshmatko.designs@gmail.com&amp;su=Coffee%20Chat%20%3C%3E%20Anton%20%2F%20%5BYour%20Name%5D&amp;body=Hey%20Anton%2C%0A%0A%5BYour%20Message%5D%0A%0ACheers%2C%0A%5BYour%20Name%5D" target="_blank" rel="noopener">
+        <span class="foot-title">Let’s talk about<br>what comes next</span>
+        <svg class="foot-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg>
+      </a>
+      <div class="foot-contacts">
+        <button class="foot-mail" type="button" data-copy="antonshmatko.designs@gmail.com" aria-label="Copy email address antonshmatko.designs@gmail.com">
+          <span>antonshmatko.designs@gmail.com</span>
+          <span class="foot-mail-hint" aria-hidden="true">Click to copy</span>
+        </button>
+        <a class="foot-chat" href="https://t.me/antonshmatko961" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21.5 3.5 2.8 10.7c-.9.4-.9 1.6.1 1.9l4.6 1.5 1.8 5.6c.3.8 1.3 1 1.9.4l2.6-2.5 4.9 3.6c.7.5 1.7.1 1.9-.7l3.1-15.6c.2-1-.8-1.8-1.7-1.4Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="m7.5 14.1 10.3-7.4-7.8 9.1" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+          <span>Telegram</span><span class="sr-only"> (opens in a new tab)</span>
+        </a>
+        <a class="foot-chat" href="https://wa.me/380661216993" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3.6 20.4 4.8 16.3A8.6 8.6 0 1 1 8 19.3Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M9.2 8.4c.2-.4.5-.4.8-.4h.4c.2 0 .4.1.5.4l.6 1.5c.1.2 0 .5-.1.6l-.5.6c-.1.1-.1.3 0 .5.6 1.1 1.5 2 2.6 2.6.2.1.4.1.5 0l.6-.5c.2-.2.4-.2.6-.1l1.5.6c.3.1.4.3.4.5v.4c0 .3 0 .6-.4.8-.6.3-1.4.5-2.2.2-2.6-.9-4.6-2.9-5.5-5.5-.3-.8-.1-1.6.2-2.2Z" fill="currentColor"/></svg>
+          <span>WhatsApp</span><span class="sr-only"> (opens in a new tab)</span>
+        </a>
+      </div>
+      <span class="sr-only" role="status" id="copyStatus"></span>
+      <div class="foot-bottom">
+        <span>© 2026 · Designed and built by Anton Shmatko with Claude and Figma MCP</span>
+        <a class="foot-link" href="../privacy.html">Privacy</a>
+        <nav class="socials" aria-label="Elsewhere">
+          <a href="https://www.behance.net/AntonDesign96" target="_blank" rel="noopener">Behance <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5" stroke="currentColor" stroke-width="1.4"/></svg><span class="sr-only">(opens in a new tab)</span></a>
+          <a href="https://dribbble.com/Shmatko" target="_blank" rel="noopener">Dribbble <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5" stroke="currentColor" stroke-width="1.4"/></svg><span class="sr-only">(opens in a new tab)</span></a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+</div>
+
+<script src="../assets/site.js"></script>
+<script src="../assets/ripple.js"></script>
+</body>
+</html>
