@@ -29,8 +29,9 @@
 .works.is-filtered { row-gap: clamp(48px, 7vw, 120px); }
 .works.is-filtered .col { display: contents; }
 /* Website tab leads with the web cases */
-.works.is-filtered[data-show="website"] .work[href*="esmaili-rugs"] { order: -2; }
-.works.is-filtered[data-show="website"] .work[href*="katalyst-kids"] { order: -1; }
+.works.is-filtered[data-show="website"] .work[href*="esmaili-rugs"] { order: -3; }
+.works.is-filtered[data-show="website"] .work[href*="katalyst-kids"] { order: -2; }
+.works.is-filtered[data-show="website"] .work[href*="mylisterhub"] { order: -1; }
 /* the right-hand cards drop by the same offset as the right column on All; the list makes room for the last one */
 @media (min-width: 761px) {
   .works.is-filtered.ends-right { padding-bottom: clamp(80px, 14vw, 220px); }
