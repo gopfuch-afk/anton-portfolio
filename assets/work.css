@@ -17,6 +17,7 @@
   .works .col:nth-child(2) .work:nth-child(4) { order: 8; }
   .works .col:nth-child(1) .work:nth-child(5) { order: 9; }
   .works .col:nth-child(2) .work:nth-child(5) { order: 10; }
+  .works .col:nth-child(2) .work:nth-child(6) { order: 12; }
 }
 .work { text-decoration: none; display: block; }
 .work .media {
