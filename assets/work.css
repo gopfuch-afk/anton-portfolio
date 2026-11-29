@@ -19,6 +19,7 @@
 .works .col:nth-child(1) .work:nth-child(7) { order: 13; }
 .works .col:nth-child(2) .work:nth-child(7) { order: 14; }
 .works .col:nth-child(1) .work:nth-child(8) { order: 15; }
+.works .col:nth-child(2) .work:nth-child(8) { order: 16; }
 @media (max-width: 760px) {
   /* one column: interleave both columns so cases keep their list order */
   .works { display: flex; flex-direction: column; gap: 56px; }
