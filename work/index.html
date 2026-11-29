@@ -28,7 +28,7 @@
 .page-hero { padding-block: clamp(32px, 6vw, 72px) clamp(40px, 6vw, 80px); }
 .page-hero h1 { font-size: clamp(2.6rem, 6.4vw, 5.76rem); line-height: 1; letter-spacing: -0.04em; margin-top: 18px; }
 .page-hero p { color: var(--muted); font-size: clamp(1.0625rem, 1.6vw, 1.25rem); line-height: 1.5; max-width: 36em; margin-top: 24px; }
-/* filter tabs (site.js): All, Product Design, Brand Identity */
+/* filter tabs (site.js): All, Product Design, Brand Identity, iOS */
 .filters { display: flex; flex-wrap: wrap; gap: 8px; margin-top: clamp(28px, 4vw, 40px); }
 .filter {
   height: 40px; padding: 0 18px; border-radius: 999px; border: 1px solid var(--line); background: transparent;
@@ -64,6 +64,7 @@
         <button class="filter" type="button" data-show="all" aria-pressed="true">All</button>
         <button class="filter" type="button" data-show="product" aria-pressed="false">Product Design</button>
         <button class="filter" type="button" data-show="branding" aria-pressed="false">Brand Identity</button>
+        <button class="filter" type="button" data-show="ios" aria-pressed="false">iOS</button>
       </div>
     </div>
 
@@ -131,7 +132,7 @@
               <p>An AI-powered customer support platform that brings conversations into one workspace, helping teams automate common questions and manage support across multiple channels.</p>
               <span class="work-cta">View case study <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"/></svg></span>
             </a>
-            <a class="work reveal" href="../work/muso-ai.html" data-cat="product">
+            <a class="work reveal" href="../work/muso-ai.html" data-cat="product ios">
               <div class="media r43" style="--g: linear-gradient(150deg, #FFF1EC, #FF8A65 60%, #BE185D)">
                 <img src="../media/muso-ai/card.webp" alt="Muso AI music credits and analytics" loading="lazy">
               </div>
