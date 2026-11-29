@@ -401,6 +401,12 @@
       // with a filter on, the cases left are laid out from the left in reading order (work.css)
       var works = document.querySelector('.works');
       if (works) works.classList.toggle('is-filtered', show !== 'all');
+      // and every second one, in list order, sits lower in the right column, staggered like All
+      var shown = Array.prototype.filter.call(cards, function (c) { return !c.hidden; });
+      shown.sort(function (x, y) { return (+getComputedStyle(x).order || 0) - (+getComputedStyle(y).order || 0); });
+      cards.forEach(function (c) { c.classList.remove('is-right'); });
+      if (show !== 'all') shown.forEach(function (c, i) { if (i % 2) c.classList.add('is-right'); });
+      if (works) works.classList.toggle('ends-right', show !== 'all' && shown.length % 2 === 0);
     });
   })();
 

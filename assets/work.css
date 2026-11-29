@@ -28,6 +28,11 @@
 /* a filter on the Work page: the cards it leaves flow left to right in list order, without the column offset */
 .works.is-filtered { row-gap: clamp(48px, 7vw, 120px); }
 .works.is-filtered .col { display: contents; }
+/* the right-hand cards drop by the same offset as the right column on All; the list makes room for the last one */
+@media (min-width: 761px) {
+  .works.is-filtered.ends-right { padding-bottom: clamp(80px, 14vw, 220px); }
+  .works.is-filtered .work.is-right { position: relative; top: clamp(80px, 14vw, 220px); }
+}
 .work { text-decoration: none; display: block; }
 .work .media {
   position: relative; aspect-ratio: 16 / 9; border-radius: 4px; overflow: hidden;
