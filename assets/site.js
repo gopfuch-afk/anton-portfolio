@@ -400,7 +400,7 @@
       cards.forEach(function (card) { card.hidden = show !== 'all' && card.getAttribute('data-cat').split(' ').indexOf(show) < 0; });
       // with a filter on, the cases left are laid out from the left in reading order (work.css)
       var works = document.querySelector('.works');
-      if (works) works.classList.toggle('is-filtered', show !== 'all');
+      if (works) { works.classList.toggle('is-filtered', show !== 'all'); works.setAttribute('data-show', show); }
       // and every second one, in list order, sits lower in the right column, staggered like All
       var shown = Array.prototype.filter.call(cards, function (c) { return !c.hidden; });
       shown.sort(function (x, y) { return (+getComputedStyle(x).order || 0) - (+getComputedStyle(y).order || 0); });
