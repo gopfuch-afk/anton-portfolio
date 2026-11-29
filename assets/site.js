@@ -398,6 +398,9 @@
       var show = btn.getAttribute('data-show');
       buttons.forEach(function (b) { b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
       cards.forEach(function (card) { card.hidden = show !== 'all' && card.getAttribute('data-cat').split(' ').indexOf(show) < 0; });
+      // with a filter on, the cases left are laid out from the left in reading order (work.css)
+      var works = document.querySelector('.works');
+      if (works) works.classList.toggle('is-filtered', show !== 'all');
     });
   })();
 

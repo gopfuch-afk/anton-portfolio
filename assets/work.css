@@ -3,22 +3,26 @@
 .works { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 clamp(16px, 2.2vw, 32px); }
 .works .col { display: flex; flex-direction: column; gap: clamp(48px, 7vw, 120px); min-width: 0; }
 .works .col:nth-child(2) { padding-top: clamp(80px, 14vw, 220px); }
+/* list order across both columns: it only shows when the columns open up (one column, or a filter on) */
+.works .col:nth-child(1) .work:nth-child(1) { order: 1; }
+.works .col:nth-child(2) .work:nth-child(1) { order: 2; }
+.works .col:nth-child(1) .work:nth-child(2) { order: 3; }
+.works .col:nth-child(2) .work:nth-child(2) { order: 4; }
+.works .col:nth-child(1) .work:nth-child(3) { order: 5; }
+.works .col:nth-child(2) .work:nth-child(3) { order: 6; }
+.works .col:nth-child(1) .work:nth-child(4) { order: 7; }
+.works .col:nth-child(2) .work:nth-child(4) { order: 8; }
+.works .col:nth-child(1) .work:nth-child(5) { order: 9; }
+.works .col:nth-child(2) .work:nth-child(5) { order: 10; }
+.works .col:nth-child(2) .work:nth-child(6) { order: 12; }
 @media (max-width: 760px) {
   /* one column: interleave both columns so cases keep their list order */
   .works { display: flex; flex-direction: column; gap: 56px; }
   .works .col { display: contents; }
-  .works .col:nth-child(1) .work:nth-child(1) { order: 1; }
-  .works .col:nth-child(2) .work:nth-child(1) { order: 2; }
-  .works .col:nth-child(1) .work:nth-child(2) { order: 3; }
-  .works .col:nth-child(2) .work:nth-child(2) { order: 4; }
-  .works .col:nth-child(1) .work:nth-child(3) { order: 5; }
-  .works .col:nth-child(2) .work:nth-child(3) { order: 6; }
-  .works .col:nth-child(1) .work:nth-child(4) { order: 7; }
-  .works .col:nth-child(2) .work:nth-child(4) { order: 8; }
-  .works .col:nth-child(1) .work:nth-child(5) { order: 9; }
-  .works .col:nth-child(2) .work:nth-child(5) { order: 10; }
-  .works .col:nth-child(2) .work:nth-child(6) { order: 12; }
 }
+/* a filter on the Work page: the cards it leaves flow left to right in list order, without the column offset */
+.works.is-filtered { row-gap: clamp(48px, 7vw, 120px); }
+.works.is-filtered .col { display: contents; }
 .work { text-decoration: none; display: block; }
 .work .media {
   position: relative; aspect-ratio: 16 / 9; border-radius: 4px; overflow: hidden;
