@@ -5,8 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Work — Anton Shmatko</title>
 <meta name="description" content="Selected product design case studies by Anton Shmatko: AI analytics, customer support, home energy and music platforms.">
-<script>var d=document.documentElement;try{localStorage.removeItem('theme');if(sessionStorage.getItem('theme')!=='dark')d.setAttribute('data-theme','light')}catch(e){d.setAttribute('data-theme','light')}</script>
-<script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('enter');setTimeout(function(){document.documentElement.classList.remove('enter')},5000)}</script>
+<script src="/assets/head.js"></script>
 <link rel="canonical" href="https://www.antonshmatko.com/work">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Anton Shmatko">
@@ -40,7 +39,6 @@
 .work-list { padding-top: 0; padding-bottom: clamp(64px, 9vw, 120px); } /* the intro above already leaves the room */
 </style>
   <!-- Vercel Web Analytics -->
-  <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
   <script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
@@ -95,7 +93,7 @@
             </a>
             <a class="work reveal" href="../work/falc-ai.html" data-cat="product">
               <div class="media r43" data-video="../media/falc-ai/cover.mp4" data-autoplay style="--g: linear-gradient(150deg, #E9EAEC, #C9CCD1)">
-                <img src="../media/falc-ai/cover.jpg" alt="Falc AI" loading="lazy" onerror="this.remove()">
+                <img src="../media/falc-ai/cover.jpg" alt="Falc AI" loading="lazy" data-fallback>
               </div>
               <div class="meta"><b>Falc AI</b><span>Retail analytics</span></div>
               <p>An AI-powered retail analytics product that helps teams understand store performance, explore data, and identify opportunities for improvement.</p>
@@ -181,7 +179,7 @@
             </a>
             <a class="work reveal" href="../work/ultimate-champions.html" data-cat="product">
               <div class="media r43" style="--g: linear-gradient(150deg, #E9EAEC, #C9CCD1)">
-                <img src="../media/ultimate-champions/card.jpg" alt="Ultimate Champions" loading="lazy" onerror="this.remove()">
+                <img src="../media/ultimate-champions/card.jpg" alt="Ultimate Champions" loading="lazy" data-fallback>
               </div>
               <div class="meta"><b>Ultimate Champions</b><span>Fantasy sports</span></div>
               <p>A fantasy sports gaming platform where fans collect digital player cards, build teams, and compete based on real-world football and basketball performances.</p>

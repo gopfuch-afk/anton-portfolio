@@ -5,8 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="Anton Shmatko — Senior Product Designer with 9 years of experience in SaaS, AI, Web3, marketplaces and enterprise platforms.">
 <title>Anton Shmatko — Senior Product Designer</title>
-<script>var d=document.documentElement;try{localStorage.removeItem('theme');if(sessionStorage.getItem('theme')!=='dark')d.setAttribute('data-theme','light')}catch(e){d.setAttribute('data-theme','light')}</script>
-<script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('enter');setTimeout(function(){document.documentElement.classList.remove('enter')},5000)}</script>
+<script src="/assets/head.js"></script>
 <link rel="canonical" href="https://www.antonshmatko.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Anton Shmatko">
@@ -137,7 +136,6 @@ a.q-tag:hover { color: var(--fg); border-color: var(--fg); }
 }
 </style>
   <!-- Vercel Web Analytics -->
-  <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
   <script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
@@ -313,27 +311,6 @@ a.q-tag:hover { color: var(--fg); border-color: var(--fg); }
 
 <script src="assets/site.js"></script>
 <script src="assets/ripple.js"></script>
-<script>
-// Kind words: one review at a time with previous / next buttons
-(function () {
-  var slides = document.querySelectorAll('#quotes .quote');
-  var count = document.querySelector('.q-count b');
-  var i = 0;
-  function set(el, on) {
-    el.classList.toggle('is-active', on);
-    if (on) { el.removeAttribute('aria-hidden'); el.inert = false; }
-    else { el.setAttribute('aria-hidden', 'true'); el.inert = true; }
-  }
-  function show(n) {
-    set(slides[i], false);
-    i = (n + slides.length) % slides.length;
-    set(slides[i], true);
-    count.textContent = i + 1;
-  }
-  document.querySelectorAll('.q-btn').forEach(function (b) {
-    b.addEventListener('click', function () { show(i + Number(b.dataset.dir)); });
-  });
-})();
-</script>
+<script src="assets/reviews.js"></script>
 </body>
 </html>
