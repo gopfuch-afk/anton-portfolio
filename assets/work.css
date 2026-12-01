@@ -22,6 +22,9 @@
 .works .col:nth-child(2) .work:nth-child(8) { order: 16; }
 .works .col:nth-child(1) .work:nth-child(9) { order: 17; }
 .works .col:nth-child(2) .work:nth-child(9) { order: 18; }
+.works .col:nth-child(1) .work:nth-child(10) { order: 19; }
+.works .col:nth-child(2) .work:nth-child(10) { order: 20; }
+.works .col:nth-child(1) .work:nth-child(11) { order: 21; }
 @media (max-width: 760px) {
   /* one column: interleave both columns so cases keep their list order */
   .works { display: flex; flex-direction: column; gap: 56px; }
