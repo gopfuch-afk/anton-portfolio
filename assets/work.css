@@ -21,6 +21,7 @@
 .works .col:nth-child(1) .work:nth-child(8) { order: 15; }
 .works .col:nth-child(2) .work:nth-child(8) { order: 16; }
 .works .col:nth-child(1) .work:nth-child(9) { order: 17; }
+.works .col:nth-child(2) .work:nth-child(9) { order: 18; }
 @media (max-width: 760px) {
   /* one column: interleave both columns so cases keep their list order */
   .works { display: flex; flex-direction: column; gap: 56px; }
@@ -34,6 +35,7 @@
 .works.is-filtered[data-show="website"] .work[href*="katalyst-kids"] { order: -3; }
 .works.is-filtered[data-show="website"] .work[href*="mylisterhub"] { order: -1; }
 .works.is-filtered[data-show="website"] .work[href*="sprava-website"] { order: -4; }
+.works.is-filtered[data-show="website"] .work[href*="/arre"] { order: -5; }
 /* the right-hand cards drop by the same offset as the right column on All; the list makes room for the last one */
 @media (min-width: 761px) {
   .works.is-filtered.ends-right { padding-bottom: clamp(80px, 14vw, 220px); }
