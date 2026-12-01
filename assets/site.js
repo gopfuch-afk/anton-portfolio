@@ -424,18 +424,26 @@
     });
   })();
 
-  // home headline role: "Product Designer." -> "Design Engineer." -> "Motion Designer." in turn once the entrance is over. The whole
+  // home headline role: "Product Designer." -> "Motion Designer." -> "Web Designer." in turn once the entrance is over. The whole
   // title is erased and the next one typed out letter by letter with a caret. The role keeps the width
   // of the longer title, so the rest of the headline never reflows.
   (function () {
     var role = document.querySelector('.h-role'), root = document.documentElement;
     if (!role || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    var titles = ['Product Designer.', 'Design Engineer.', 'Motion Designer.'];
+    var titles = ['Product Designer.', 'Motion Designer.', 'Web Designer.'];
+    // the tool icons follow the role: Lottie and After Effects for motion, Claude and Figma otherwise
+    var pair = document.querySelector('.h-tools');
+    function tools(t) {
+      if (!pair) return;
+      var motion = t === 'Motion Designer.';
+      pair.classList.toggle('is-motion', motion); pair.classList.toggle('is-swapped', motion);
+    }
     function start() {
       role.innerHTML = '<span class="r-text">' + titles[0] + '</span><i class="r-caret" aria-hidden="true"></i>';
-      role.setAttribute('aria-label', 'Product Designer, Design Engineer and Motion Designer');
+      role.setAttribute('aria-label', 'Product Designer, Motion Designer and Web Designer');
       var text = role.querySelector('.r-text'), now = 0;
-      role.style.minWidth = role.getBoundingClientRect().width / parseFloat(getComputedStyle(role).fontSize) + 'em';
+      var box = role.getBoundingClientRect(), fs = parseFloat(getComputedStyle(role).fontSize);
+      role.style.minWidth = box.width / fs + 'em'; role.style.minHeight = box.height / fs + 'em'; // a shorter title never moves the rest
       function erase(done) {
         if (!text.textContent) return setTimeout(done, 300);
         text.textContent = text.textContent.slice(0, -1); setTimeout(function () { erase(done); }, 45);
@@ -448,6 +456,7 @@
         role.classList.add('is-typing');
         now = (now + 1) % titles.length;
         erase(function () {
+          tools(titles[now]);
           type(titles[now], function () {
             setTimeout(function () { role.classList.remove('is-typing'); setTimeout(cycle, 3600); }, 900);
           });
