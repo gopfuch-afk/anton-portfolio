@@ -37,7 +37,8 @@
 .works.is-filtered[data-show="website"] .work[href*="esmaili-rugs"] { order: -2; }
 .works.is-filtered[data-show="website"] .work[href*="katalyst-kids"] { order: -3; }
 .works.is-filtered[data-show="website"] .work[href*="mylisterhub"] { order: -1; }
-.works.is-filtered[data-show="website"] .work[href*="sprava-website"] { order: -4; }
+.works.is-filtered[data-show="website"] .work[href*="sprava-website"] { order: 99; } /* last */
+.works.is-filtered[data-show="website"] .work[href*="investbnb"] { order: -4; }
 .works.is-filtered[data-show="website"] .work[href*="/arre"] { order: -5; }
 /* the right-hand cards drop by the same offset as the right column on All; the list makes room for the last one */
 @media (min-width: 761px) {
