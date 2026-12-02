@@ -25,6 +25,7 @@
 .works .col:nth-child(1) .work:nth-child(10) { order: 19; }
 .works .col:nth-child(2) .work:nth-child(10) { order: 20; }
 .works .col:nth-child(1) .work:nth-child(11) { order: 21; }
+.works .col:nth-child(2) .work:nth-child(11) { order: 22; }
 @media (max-width: 760px) {
   /* one column: interleave both columns so cases keep their list order */
   .works { display: flex; flex-direction: column; gap: 56px; }
@@ -39,7 +40,8 @@
 .works.is-filtered[data-show="website"] .work[href*="mylisterhub"] { order: -1; }
 .works.is-filtered[data-show="website"] .work[href*="sprava-website"] { order: 99; } /* last */
 .works.is-filtered[data-show="website"] .work[href*="investbnb"] { order: -4; }
-.works.is-filtered[data-show="website"] .work[href*="/arre"] { order: -5; }
+.works.is-filtered[data-show="website"] .work[href*="/arre"] { order: -6; }
+.works.is-filtered[data-show="website"] .work[href*="aurbitrage-website"] { order: -5; }
 /* the right-hand cards drop by the same offset as the right column on All; the list makes room for the last one */
 @media (min-width: 761px) {
   .works.is-filtered.ends-right { padding-bottom: clamp(80px, 14vw, 220px); }
