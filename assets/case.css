@@ -150,3 +150,7 @@ ul.ph-text { padding-left: 32px; }
 @media (prefers-reduced-motion: reduce) {
   .next .frame > img { transition: none; }
 }
+
+/* a deck of prepared slides (Aurbitrage): stacked on their own dark background, each at most its own width (--w) */
+.deck { margin: 0; background: #111; border-radius: 4px; overflow: hidden; }
+.deck img { display: block; width: 100%; height: auto; max-width: var(--w, 100%); margin-inline: auto; }
