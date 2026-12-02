@@ -126,7 +126,7 @@
 @media (prefers-reduced-motion: reduce) { .work-soon::before { animation: none; } }
 
 /* a case's results under its description (home): a figure over a short caption */
-.work-stats { display: flex; gap: clamp(28px, 3.2vw, 48px); margin: 24px 0 0; }
+.work-stats { display: flex; flex-wrap: wrap; gap: 16px clamp(28px, 3.2vw, 48px); margin: 24px 0 0; }
 .work-stats dt { font-size: clamp(1.5rem, 2.2vw, 2rem); line-height: 1; letter-spacing: -0.02em; color: var(--fg); }
 .work-stats dd { margin: 6px 0 0; font-size: 13px; color: var(--muted); }
 /* tablet and phone: the case title stays larger than its figures, as on desktop */
