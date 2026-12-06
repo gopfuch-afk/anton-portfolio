@@ -27,6 +27,7 @@
 .works .col:nth-child(1) .work:nth-child(11) { order: 21; }
 .works .col:nth-child(2) .work:nth-child(11) { order: 22; }
 .works .col:nth-child(2) .work:nth-child(12) { order: 24; }
+.works .col:nth-child(1) .work:nth-child(12) { order: 23; }
 @media (max-width: 760px) {
   /* one column: interleave both columns so cases keep their list order */
   .works { display: flex; flex-direction: column; gap: 56px; }
@@ -39,6 +40,7 @@
 .works.is-filtered[data-show="website"] .work[href*="esmaili-rugs"] { order: -3; }
 .works.is-filtered[data-show="website"] .work[href*="katalyst-kids"] { order: -4; }
 .works.is-filtered[data-show="website"] .work[href*="webstreet"] { order: -6; }
+.works.is-filtered[data-show="website"] .work[href*="lumi-website"] { order: -1; }
 .works.is-filtered[data-show="website"] .work[href*="mylisterhub"] { order: -2; }
 .works.is-filtered[data-show="website"] .work[href*="sprava-website"] { order: 99; } /* last */
 .works.is-filtered[data-show="website"] .work[href*="investbnb"] { order: -5; }
